@@ -5,20 +5,20 @@
 class AwsOidc < Formula
   desc "A command line utility tool to help generate AWS STS credentials from an OIDC application."
   homepage "https://github.com/chanzuckerberg/aws-oidc"
-  version "0.41.0"
+  version "0.41.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.0/aws-oidc_0.41.0_darwin_amd64.tar.gz"
-      sha256 "040f662502b9d8d1f4baafc7bc357f07780277cd65c3fcab9e7b1f5b9600bead"
+      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.1/aws-oidc_0.41.1_darwin_amd64.tar.gz"
+      sha256 "8eb72b899384021bc5d532951a55d7018a0a61a03badb74d57ef88d643a81249"
 
       define_method(:install) do
         bin.install "aws-oidc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.0/aws-oidc_0.41.0_darwin_arm64.tar.gz"
-      sha256 "56e409b1815ac8a8a1ad36f8d808a3085535f1c017033eb34235f81477ff018a"
+      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.1/aws-oidc_0.41.1_darwin_arm64.tar.gz"
+      sha256 "8daca4f19ced4c5db654a81bc48fd43f64c4a8e974b377d34fd66297579be206"
 
       define_method(:install) do
         bin.install "aws-oidc"
@@ -28,15 +28,15 @@ class AwsOidc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.0/aws-oidc_0.41.0_linux_amd64.tar.gz"
-      sha256 "3f05654feeca7bde02d76b5501e2d653e72d2a82299971377f7f028ed8b9c916"
+      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.1/aws-oidc_0.41.1_linux_amd64.tar.gz"
+      sha256 "c42db5e3e5479680d282077d1c5a941103308b470bbaad102bd27f5e51d28a16"
       define_method(:install) do
         bin.install "aws-oidc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.0/aws-oidc_0.41.0_linux_arm64.tar.gz"
-      sha256 "6f9c69ff91d5cddbce14b987c742c77bf7164da3803c55986fae493987342232"
+      url "https://github.com/chanzuckerberg/aws-oidc/releases/download/v0.41.1/aws-oidc_0.41.1_linux_arm64.tar.gz"
+      sha256 "34ccdc4863f5a9bfc808fde004b966c248af0f45eab88ba4216ddd60c9f62b4a"
       define_method(:install) do
         bin.install "aws-oidc"
       end

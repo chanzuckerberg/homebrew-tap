@@ -5,20 +5,20 @@
 class Fogg < Formula
   desc "Terraform without pain."
   homepage "https://github.com/chanzuckerberg/fogg"
-  version "0.92.56"
+  version "0.92.57"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.56/fogg_0.92.56_darwin_amd64.tar.gz"
-      sha256 "b346a3f32f9852f7f7aec59b9bc26db25a2510d9e769c86fca71ca63df93bf3d"
+      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.57/fogg_0.92.57_darwin_amd64.tar.gz"
+      sha256 "6e66f998ec9e06e44d8236c6020d233a6f4709fbe578b28ed14c2c40d440c97e"
 
       define_method(:install) do
         bin.install "fogg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.56/fogg_0.92.56_darwin_arm64.tar.gz"
-      sha256 "9f5a4a538c7878cc00613ce6bc48bf4ac4b85d5c0bd39c55a040f9a864a48566"
+      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.57/fogg_0.92.57_darwin_arm64.tar.gz"
+      sha256 "50b8cba3d0437feebbfd709ad9428d995edf74b5db5941675e6b9a5aeb8d7e42"
 
       define_method(:install) do
         bin.install "fogg"
@@ -28,15 +28,15 @@ class Fogg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.56/fogg_0.92.56_linux_amd64.tar.gz"
-      sha256 "b97053c38ebbeffcb6567e88dc6ca17f67c3953cfe81f8a7825027332e0b4857"
+      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.57/fogg_0.92.57_linux_amd64.tar.gz"
+      sha256 "d8403d9fde7526dfd0f58a4ae8b01e654b9355111761b7fc67d8c0267244d146"
       define_method(:install) do
         bin.install "fogg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.56/fogg_0.92.56_linux_arm64.tar.gz"
-      sha256 "7a351ee1dc27197f99e2125824c0e0393cf16eef7a449b94b88ae897a4444539"
+      url "https://github.com/chanzuckerberg/fogg/releases/download/v0.92.57/fogg_0.92.57_linux_arm64.tar.gz"
+      sha256 "1102b0624e806474a2a929d978cd33ce1c2d86cea90f0761e27cdb3aa7659d19"
       define_method(:install) do
         bin.install "fogg"
       end

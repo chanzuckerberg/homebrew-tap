@@ -5,20 +5,20 @@
 class Argus < Formula
   desc "The command line tool for the Argus platform."
   homepage "https://github.com/chanzuckerberg/argus-artifacts"
-  version "0.156.2"
+  version "0.157.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.156.2/argus_0.156.2_darwin_amd64.tar.gz"
-      sha256 "077d3f77f2de56508532e9820f8000b88d3d970282164482a36faaee7675c500"
+      url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.157.0/argus_0.157.0_darwin_amd64.tar.gz"
+      sha256 "4f023ce62b11e07262e6a5b4df796a6459fc25a9e2dbf6fdb98fb4335053707f"
 
       def install
         bin.install "argus"
       end
     end
     on_arm do
-      url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.156.2/argus_0.156.2_darwin_arm64.tar.gz"
-      sha256 "b21d161e10b4a18afa9f8b1230cc7ed47ea68d303636bbb83b1a638f906c0187"
+      url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.157.0/argus_0.157.0_darwin_arm64.tar.gz"
+      sha256 "e2cb4ee969fd386c7f93e2bdffd75d14f8b3c250cb7deac138cb74ba00fb5c15"
 
       def install
         bin.install "argus"
@@ -29,8 +29,8 @@ class Argus < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.156.2/argus_0.156.2_linux_amd64.tar.gz"
-        sha256 "31f59ef93f936425c5be42016f4be8031db755ccc78776c7ae7f885cb87d9284"
+        url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.157.0/argus_0.157.0_linux_amd64.tar.gz"
+        sha256 "eedca1d6222e73aaed9169241a41ea5bbb5578a3cc181446d3b0884eafee5c00"
 
         def install
           bin.install "argus"
@@ -39,8 +39,8 @@ class Argus < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.156.2/argus_0.156.2_linux_arm64.tar.gz"
-        sha256 "35e5fe39d43d4c47c38162773b750fbd20d85066172530745c9fc5a5b75d3977"
+        url "https://github.com/chanzuckerberg/argus-artifacts/releases/download/v0.157.0/argus_0.157.0_linux_arm64.tar.gz"
+        sha256 "5fdfe9723185c9760fa2e6bec794fdb42be67d812b4ac8f8fb9e2561d3a6b84f"
 
         def install
           bin.install "argus"
